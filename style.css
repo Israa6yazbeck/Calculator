@@ -1,0 +1,26 @@
+.ot{
+    height: 100px;
+    width: 100px;
+}
+h2{
+    color: black;
+}
+.container{
+    display: grid;
+    height: 20%;
+    width: 20%;
+   
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+   
+}
+button{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(27, 181, 198);
+    border: 1px solid rgb(0, 0, 0);
+}
+div{
+    gap: 0px;
+    justify-self: center;
+}
